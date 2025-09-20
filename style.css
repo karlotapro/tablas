@@ -1,0 +1,99 @@
+/* Estilos generales */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+
+h1 {
+  margin-top: 40px;
+  color: #fff;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+
+form {
+  margin: 30px auto;
+  background: #ffffffcc;
+  padding: 20px 25px;
+  border-radius: 12px;
+  width: 320px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #333;
+}
+
+input {
+  padding: 10px;
+  margin-bottom: 15px;
+  width: 90%;
+  border: 2px solid #9face6;
+  border-radius: 6px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #74ebd5;
+  box-shadow: 0 0 8px rgba(116, 235, 213, 0.6);
+}
+
+
+button {
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  border: none;
+  padding: 10px 15px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  width: 100%;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+
+#resultado {
+  margin-top: 20px;
+  padding: 20px;
+  background: #ffffffcc;
+  border-radius: 12px;
+  width: 350px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  text-align: left;
+}
+
+#resultado h3 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+#resultado p {
+  margin: 5px 0;
+  color: #444;
+}
+
+#resultado h4 {
+  text-align: center;
+  color: #222;
+  margin-top: 15px;
+  font-weight: bold;
+}
